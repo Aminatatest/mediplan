@@ -1,0 +1,12 @@
+@import "bootswatch/dist/minty/variables";
+@import "bootstrap/scss/bootstrap";
+@import "bootswatch/dist/minty/bootswatch";
+
+/* Custom */
+.hero {
+  background: linear-gradient(135deg, #3cc3bd 0%, #2a9d8f 100%);
+  color: #fff;
+  border-radius: 18px;
+  padding: 2rem 1.5rem;
+  box-shadow: 0 6px 30px rgba(0,0,0,.12);
+}
